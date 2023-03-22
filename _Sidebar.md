@@ -1,5 +1,5 @@
 **Contents**
-* [Home](https://github.com/eyalrund/concord-bft/wiki)
+* [Home](https://github.com/vmware/concord-bft/wiki)
 * [[Getting Started| Getting Started]]
 * [[Platform-Requirements| Requirements]]
 * [[Architecture| Architecture]]
