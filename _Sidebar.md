@@ -7,6 +7,6 @@
 * [[Operations| Operations]]
 * [[Contributing to Concord-BFT | Contributors' Guide]]
 * [[Apollo Testing Framework| Apollo Testing Framework]]
-* [Code of Conduct](https://github.com/vmware/concord-bft/blob/master/CODE-OF-CONDUCT.md)
+* [[Code of Conduct| Code of Conduct]]
 * [[FAQ| https://cla.vmware.com/faq]]
 
