@@ -5,7 +5,7 @@
 * [[Architecture| Architecture]]
 * [[Infrastructure| Infrastructure]]
 * [[Operations| Operations]]
-* [Contributing to Concord-BFT](https://github.com/vmware/concord-bft/blob/master/CONTRIBUTING.md)
+* [[Contributing to Concord-BFT | Contributors' Guide]]
 * [[Apollo Testing Framework| Apollo Testing Framework]]
 * [Code of Conduct](https://github.com/vmware/concord-bft/blob/master/CODE-OF-CONDUCT.md)
 * [[FAQ| https://cla.vmware.com/faq]]
