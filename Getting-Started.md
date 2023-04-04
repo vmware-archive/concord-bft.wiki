@@ -2,7 +2,7 @@
 
 git clone https://github.com/vmware/concord-bft.git
 
-## Install and Build (Ubuntu Linux 18.04)
+## Install and Build (Ubuntu Linux 22.04)
 
 Concord-BFT supports two kinds of builds: native and docker.
 
