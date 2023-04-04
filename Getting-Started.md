@@ -108,12 +108,3 @@ The CI builds and runs tests in a docker container. To add a new dependency or t
 Important notes:
 1. Adding dependencies or tools directly to the `Dockerfile` is strongly not recommended because it breaks the native build support.
 2. If any tools are installed during the build but not needed for the actual compilation/debugging/test execution(for example, `git`), please remove them(`Dockerfile` is an example). The reason is that the image is supposed to be as tiny as possible.
-
-//EEE is the default different for native?
-We support both UDP and TCP communication. UDP is the default. In order to
-enable TCP communication, build with `-DBUILD_COMM_TCP_PLAIN=TRUE` in the cmake
-instructions shown above.  If set, the test client will run using TCP. If you
-wish to use TCP in your application, you need to build the TCP module as
-mentioned above and then create the communication object using CommFactory and
-passing PlainTcpConfig object to it.
-
